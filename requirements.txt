@@ -1,0 +1,3 @@
+dlib-bin
+opencv-contrib-python
+numpy

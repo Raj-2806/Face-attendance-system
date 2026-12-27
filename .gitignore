@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+.venv/
+# never upload faces or attendance records
+data/
+attendance.db
